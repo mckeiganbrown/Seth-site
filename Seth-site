@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Seth McKeigan-Brown</title>
+  <meta name="description" content="Paid ads management for e-commerce brands." />
+  <style>
+    body { font-family: Arial, sans-serif; margin:0; padding:0; background:#fff; color:#111; }
+    .wrap { max-width: 720px; margin: 0 auto; padding: 56px 20px; }
+    .card { border: 1px solid #e6e6e6; border-radius: 14px; padding: 28px; }
+    h1 { margin: 0 0 10px; font-size: 32px; }
+    p { margin: 0 0 18px; line-height: 1.5; color:#333; }
+    .btns { display:flex; gap:12px; flex-wrap:wrap; margin-top: 18px; }
+    a.btn {
+      display:inline-block; padding: 12px 16px; border-radius: 12px;
+      border: 1px solid #111; text-decoration:none; color:#111; font-weight:600;
+    }
+    a.btn.primary { background:#111; color:#fff; }
+    .small { margin-top: 18px; font-size: 12px; color:#666; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="card">
+      <h1>Seth McKeigan-Brown</h1>
+      <p>I help e-commerce brands grow with paid ads on Meta (Facebook/Instagram) and TikTok.</p>
+
+      <div class="btns">
+        <a class="btn primary" href="mailto:Sethporterbrown@outlook.com?subject=Paid%20Ads%20Inquiry">Contact (Email)</a>
+        <a class="btn" href="sms:+17787797763">Contact (Text)</a>
+      </div>
+
+      <p class="small">
+        Email: Sethporterbrown@outlook.com · Phone: 778-779-7763
+      </p>
+    </div>
+  </main>
+</body>
+</html>
